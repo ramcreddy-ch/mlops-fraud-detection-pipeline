@@ -1,0 +1,30 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Data
+*.joblib
+fraud_training_data.csv
+
+# Docker
+*.log
+
+# OS
+.DS_Store
